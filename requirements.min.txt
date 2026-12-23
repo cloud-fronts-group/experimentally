@@ -16,7 +16,7 @@ watchdog==3.0.0
 typer==0.3
 rich==13
 iterative-telemetry==0.0.5
-dynaconf==3.2.4
+dynaconf==3.2.13
 pyarrow==14.0.1
 pyspark==3.4.0
 fsspec==2024.9.0
